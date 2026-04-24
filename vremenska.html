@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vremenska Prognoza</title>
+    <link rel="stylesheet" href="vremenska.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Vremenska Prognoza</h1>
+        
+        <select id="citySelect">
+            <option value="">Odaberi glavni grad EU...</option>
+            <option value="Amsterdam">Amsterdam (Holandija)</option>
+            <option value="Athens">Atena (Grčka)</option>
+            <option value="Berlin">Berlin (Njemačka)</option>
+            <option value="Bratislava">Bratislava (Slovačka)</option>
+            <option value="Brussels">Bruxelles (Belgija)</option>
+            <option value="Bucharest">Bukurešt (Rumunija)</option>
+            <option value="Budapest">Budimpešta (Mađarska)</option>
+            <option value="Dublin">Dublin (Irska)</option>
+            <option value="Helsinki">Helsinki (Finska)</option>
+            <option value="Copenhagen">Kopenhagen (Danska)</option>
+            <option value="Lisbon">Lisabon (Portugal)</option>
+            <option value="Ljubljana">Ljubljana (Slovenija)</option>
+            <option value="Luxembourg">Luxembourg (Luksemburg)</option>
+            <option value="Madrid">Madrid (Španija)</option>
+            <option value="Nicosia">Nikozija (Cipar)</option>
+            <option value="Paris">Pariz (Francuska)</option>
+            <option value="Prague">Prag (Češka)</option>
+            <option value="Riga">Riga (Latvija)</option>
+            <option value="Rome">Rim (Italija)</option>
+            <option value="Sofia">Sofija (Bugarska)</option>
+            <option value="Stockholm">Stockholm (Švedska)</option>
+            <option value="Tallinn">Tallinn (Estonija)</option>
+            <option value="Valletta">Valletta (Malta)</option>
+            <option value="Vienna">Beč (Austrija)</option>
+            <option value="Vilnius">Vilnius (Litva)</option>
+            <option value="Warsaw">Varšava (Poljska)</option>
+            <option value="Zagreb">Zagreb (Hrvatska)</option>
+        </select>
+
+        <div id="weatherDisplay" class="weather-box">
+            <h2 id="cityName">-</h2>
+            <img id="weatherIcon" src="" alt="Vrijeme" style="width: 100px; display: none; margin: 0 auto;">
+            <p id="description">-</p>
+            <h3 id="temp">- °C</h3>
+        </div>
+    </div>
+
+    <script src="vremenska.js"></script>
+</body>
+</html>
